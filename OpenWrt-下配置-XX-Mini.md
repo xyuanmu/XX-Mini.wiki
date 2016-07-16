@@ -1,8 +1,12 @@
+读本篇教程前
+作者认为您已了解并能使用这些软件winscp、putty、chorme浏览器。
+有以下技能“openwrt刷机”、“ssh指令能照猫画虎的打出来”。
+有opwnrt路由器一台，windows电脑一台。
 1. 申请APPID，若用公用可跳过此步。[how to create my appids](https://github.com/XX-net/XX-Net/wiki/how-to-create-my-appids) 写的很详细。
 
 2. 下载xx-mini并解压缩，根据主页说明修改proxy.ini。
 
-3. 使用winscp上传xx-mini文件夹到任意路由路径。
+3. 使用winscp上传xx-mini文件夹到路由器中任意目录（我是菜鸟的话就放在根/目录下）。
 
 4. 使用putty ssh指令安装xx-mini支持库，具体如下：
   * 安装python
@@ -15,9 +19,9 @@ opkg install pyopenssl python-openssl --force-depends --force-overwrite
  ```
   * --force-depends --force-overwrite指令应该是强制安装的意思，如果能直接安装不用加，如果安装错误可以尝试，但是可能会出现其他错误，我强制安装没有问题，不保证其他朋友不出问题，当出现找不到安装包的时候，可以考虑更换合适软件源。
 
-5. 使用SSH 指令运行xx-mini `python /../xx-mini/propy.py` 路径根据自己文件的位置调整。
+5. 使用SSH 指令运行xx-mini `python /../xx-mini/proxy.py` 路径根据自己文件的位置调整。
 
-　
+
 * 如果开始扫描IP了应该就属于安装成功了，慢慢的等扫描结束吧。
 * 有其他小问题可以去  
 https://github.com/xyuanmu/XX-Mini/issues/55  

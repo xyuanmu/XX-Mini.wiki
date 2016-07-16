@@ -1,6 +1,9 @@
 读本篇教程前
+
 作者认为您已了解并能使用这些软件winscp、putty、chorme浏览器。
+
 有以下技能“openwrt刷机”、“ssh指令能照猫画虎的打出来”。
+
 有opwnrt路由器一台，windows电脑一台。
 
 1. 申请APPID，若用公用可跳过此步。[how to create my appids](https://github.com/XX-net/XX-Net/wiki/how-to-create-my-appids) 写的很详细。

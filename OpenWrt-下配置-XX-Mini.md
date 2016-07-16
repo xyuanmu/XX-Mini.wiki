@@ -1,8 +1,8 @@
 读本篇教程前
 
-作者认为您已了解并能使用这些软件winscp、putty、chorme浏览器。
+作者认为您已了解并能使用这些软件：winscp、putty、chorme浏览器。
 
-有以下技能“openwrt刷机”、“ssh指令能照猫画虎的打出来”。
+有这些技能：“openwrt刷机”、“ssh指令能照猫画虎的打出来”。
 
 有opwnrt路由器一台，windows电脑一台。
 

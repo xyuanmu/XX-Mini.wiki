@@ -13,6 +13,11 @@
 3. 使用winscp上传xx-mini文件夹到路由器中任意目录（我是菜鸟的话就放在根/目录下）。
 
 4. 使用putty ssh指令安装xx-mini支持库，具体如下：
+
+  * 更新软件列表
+ ```
+opkg update
+ ```
   * 安装python
  ```
 opkg install python
